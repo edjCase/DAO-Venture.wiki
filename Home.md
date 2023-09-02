@@ -1,3 +1,5 @@
+DAOball: Community‐Driven Spectator Sport
+
 # Mission
 
 DAOball is designed to be a self-sustaining system with no underlying business model. The primary goal is to establish an autonomous, community-led environment where governance and development are eventually handed over to the community itself. By focusing on collective decision-making and decentralized contributions, we aim to explore the potential and limitations of community-driven platforms. DAOball seeks to become a living system that evolves organically, shaped by the participation and shared resources of its community members.
