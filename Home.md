@@ -4,7 +4,7 @@ Dive into the heart of DAOball, a unique blend of community-driven storytelling 
 
 - **[Overview of DAOball](Overview)**  
 
-- **[How to Play](#How-to-Play)**  
+- **[How to Play](How-to-Play)**  
 
 - **[Teams and Governance](#Teams-and-Governance)**  
 
