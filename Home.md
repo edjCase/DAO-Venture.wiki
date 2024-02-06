@@ -1,6 +1,6 @@
 Dive into the heart of DAOball, a unique blend of community-driven storytelling and simulated sports excitement. Whether you're here to spectate the unpredictable matches, contribute to your team's strategy, or shape the evolving narrative of the DAOball universe, this wiki is your ultimate guide.
 
-## Quick Links
+# Quick Links
 
 - **[Overview of DAOball](Overview)**  
 
@@ -11,7 +11,6 @@ Dive into the heart of DAOball, a unique blend of community-driven storytelling 
 - **[Challenges and Opportunities](#Challenges-and-Opportunities)**
 
 # Overview of DAOball
-## Introduction
 DAOball stands as a unique fusion of a community-driven experience and a simulated spectator sport, reminiscent of real-world sports dynamics but with a twist: the narrative and outcomes are shaped collectively by its community, akin to a tabletop role-playing game. Unlike traditional games where direct control determines outcomes, DAOball hinges on strategic pre and post-match decisions made by team DAOs (Decentralized Autonomous Organizations). These decisions, alongside player stats and an element of randomness, fuel the simulation engine that plays out the matches. This setup invites anyone to be a spectator, enjoying the thrill of prediction and observation, while offering dedicated players the opportunity to dive deeper, joining team DAOs to influence team governance and match strategies.
 
 Inspired by the whimsical nature of Blaseball and Jelle's Marble Runs spectator sports, and the communal gameplay of Twitch Plays Pokémon, DAOball aims to merge the excitement of spectator sports with the collaborative spirit of community-led gaming. The choice of the Internet Computer as a platform underpins the vision of a game not just hosted on the web but governed by its players through the innovative use of DAOs and smart contracts.
