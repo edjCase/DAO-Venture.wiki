@@ -24,26 +24,29 @@ The cornerstone of DAOball is its emphasis on DAO and community-based decision-m
 
 Looking forward, the vision for DAOball is one of continuous growth and decentralization. The aim is to expand the universe of DAOball, introducing more sophisticated mechanisms for community control and steering the game towards true decentralization. In this future, the original team envisions themselves as contributors rather than proprietors, collaborating with an active, engaged community to shape the trajectory of DAOball.
 
+## Guiding Principles
 
-# **Our Values**
+DAOball is built on the principles of Web3 technology, aiming for a model that's different from typical online ventures that often focus on profit. We avoid engaging in speculative investments like NFTs or tokens and steer clear of traditional venture capital pressures.
 
-At the heart of DAOBall, our values are rooted in leveraging the unique opportunities provided by Web3, a technology that allows for aligning the incentives of all involved parties in ways that were previously unattainable. Unlike conventional online ventures driven by profit and market trends, we’re consciously steering away from speculative investment ~~in NFTs or tokens~~ and the pressures often associated with VC investment and monetization.
+The goal of DAOball is to establish a platform that is sustained by its community, valuing contributions and creativity. By aligning the interests of all participants, we aim to create an enjoyable experience that evolves with the community's input, emphasizing cooperation and genuine interaction.
 
+DAOball is an attempt to explore new ways of online interaction, with a strong emphasis on community input and shared enthusiasm for the game. Our approach is to build not just a game but a community space that prioritizes practical innovation and genuine experiences over commercial success.
+
+## Internet Computer (ICP)
+
+The Internet Computer introduces a new approach to online development with its blockchain-based foundation, focusing on openness and adaptability. Its decentralized nature allows for a more collaborative and flexible environment, which is particularly beneficial for projects like DAOball.
+
+### Features of ICP:
+
+- **Decentralization**: ICP's structure allows DAOball to operate without central control, enabling the community to have a say in the game's development and direction.
   
+- **Adaptability**: The platform is designed to be mutable, meaning DAOball can be updated and changed over time based on community feedback, keeping the game relevant and engaging.
 
-~~Our vision isn’t to turn DAOBall into a vehicle to enrich ourselves but~~ to create a self-sustaining, community-driven system that rewards genuine contributions and creativity. By aligning incentives, we’re able to focus on creating a great experience that can grow with the community. It’s about fostering collaboration over speculation, and meaningful engagement over profit.
+- **Scalability**: ICP is built to support growth, allowing DAOball to expand its features and accommodate more users without significant technical challenges.
 
-We see in DAOBall the potential to redefine what an online interactive experience can be. By prioritizing community empowerment and shared passion for the experience itself, we’re working to create a space where e~~veryone has the opportunity to thrive.~~ We’re not just building ~~a~~ product; we’re nurturing an environment that values innovation over hype, ~~and authenticity over commercialism~~. Our goal is to create a living experience that evolves with the community, celebrating the true spirit of shared enjoyment and collective growth.
+- **Security**: With robust security measures, ICP ensures the safety of transactions and data, which is crucial for maintaining trust and smooth operation.
 
-# **Internet Computer**
+- **Interoperability**: The ability to integrate various services seamlessly makes DAOball more interactive and enjoyable without complicating the user experience.
 
-The Internet Computer (ICP) is a technology built on top of blockchain, introducing a novel approach to online development that emphasizes openness, collaboration, and adaptability. Unlike traditional platforms, ICP leverages the decentralized nature of blockchain to create a more flexible and innovative environment. This allows for projects like DAOball to explore new ways to engage, grow, and adapt with its community. It’s not just about building on the internet; it’s about expanding what the internet can be, opening up possibilities that align with modern needs and aspirations. Here are some of the features of ICP that we think will help us build a better experience:
-
-*   Decentralized Structure: ICP allows us to build DAOBall in a way that’s not controlled by a single entity. This means we can involve the community and make sure it’s not just us making all the decisions.
-*   Mutability via DAO: Many online platforms are set in stone once they’re made. With ICP, we have the option to change and adapt DAOBall over time. This can be done through a DAO, where collective decisions can be made, so the experience can evolve based on what people want.
-*   Scalability: ICP’s design should allow us to grow DAOBall without too many technical headaches. If we want to add new features or more people join, the platform can handle it.
-*   Security: ICP has features to keep transactions and data secure. This is essential for building trust and making sure everything runs smoothly.
-*   Interoperability: The ability to easily add and integrate different services like chat or social media is a helpful feature of ICP. This could make DAOBall more enjoyable and versatile without overly complicating things.
-
-In straightforward terms, we’re using ICP to build DAOBall because it has features that align with our goals. We’re not promising the moon, but we do think these features can help us create something interesting and engaging. It’s a work in progress, and we value your input and support as we move forward.
+Using ICP, we aim to build DAOball with a focus on practicality and community involvement. This approach is about making the most of ICP's features to create an engaging and evolving game, with an open invitation for community feedback and participation in its development.
 
