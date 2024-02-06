@@ -33,9 +33,3 @@ Dive into the heart of DAOball, a unique blend of community-driven storytelling 
 
 - **[Glossary](#Glossary)**  
   Demystify DAOball terminology, ensuring all community members, new and old, speak the same language.
-
----
-
-## Introduction
-
-DAOball merges the thrill of sports with the collaborative essence of tabletop gaming, set in a vibrant community-led universe. Here, every match is a story waiting to be told, shaped by the collective will of its players. Navigate through the wiki to uncover the mechanics, lore, and spirit of DAOball, and learn how you can be a part of this ever-evolving spectacle.
