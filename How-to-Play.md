@@ -1,11 +1,10 @@
 # How to Play
 DAOball offers a unique blend of spectatorship and active participation, set in a universe where the community drives the narrative and outcomes of a simulated sport. Here's how to dive into the world of DAOball, whether you're here to watch the drama unfold or to shape the destiny of your favorite team.
 
-# Getting Started
-## Spectators:
+## Spectators
 Anyone can enjoy the spectacle of DAOball matches by visiting [daoball.xyz](https://daoball.xyz/). As a spectator, you can watch matches, follow team progress, and engage with the community on social media. For those looking to immerse themselves further by predicting match outcomes and selecting favorite teams, creating an account on the site is straightforward and free of charge.
 
-## Team Members:
+## Team Members
 To actively participate in a team's decision-making process, an invite is required during the beta phase. Future iterations will see teams functioning as DAOs, where membership can be obtained through purchasing or staking tokens. It's important to note that team participation requires more engagement, but for those just spectating, the process is designed to be as frictionless as possible, with no need for a wallet or browser extensions.
 
 ## Game Mechanics
