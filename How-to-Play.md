@@ -1,4 +1,3 @@
-# How to Play
 DAOball offers a unique blend of spectatorship and active participation, set in a universe where the community drives the narrative and outcomes of a simulated sport. Here's how to dive into the world of DAOball, whether you're here to watch the drama unfold or to shape the destiny of your favorite team.
 
 ## Spectators
