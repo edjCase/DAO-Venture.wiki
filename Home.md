@@ -2,8 +2,6 @@ Dive into the heart of DAOball, a unique blend of community-driven storytelling 
 
 # Quick Links
 
-- **[Overview of DAOball](Overview)**  
-
 - **[How to Play](How-to-Play)**
 
 - **[Development Roadmap](#Development-Roadmap)**  
