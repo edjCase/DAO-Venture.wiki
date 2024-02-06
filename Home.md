@@ -1,5 +1,3 @@
-# Welcome to the DAOball Wiki
-
 Dive into the heart of DAOball, a unique blend of community-driven storytelling and simulated sports excitement. Whether you're here to spectate the unpredictable matches, contribute to your team's strategy, or shape the evolving narrative of the DAOball universe, this wiki is your ultimate guide.
 
 ## Quick Links
