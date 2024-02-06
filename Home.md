@@ -4,15 +4,7 @@ Dive into the heart of DAOball, a unique blend of community-driven storytelling 
 
 - **[Overview of DAOball](Overview)**  
 
-- **[How to Play](How-to-Play)**  
-
-- **[Teams and Governance](#Teams-and-Governance)**  
-
-- **[Players and Progression](#Players-and-Progression)**  
-
-- **[Matches and Events](#Matches-and-Events)**  
-
-- **[Community Engagement](#Community-Engagement)**  
+- **[How to Play](How-to-Play)**
 
 - **[Development Roadmap](#Development-Roadmap)**  
 
