@@ -45,6 +45,7 @@
 **Motto:** "Brewing Strategies, Steaming Ahead"
 
 **Description:** Steeped in tradition yet always ready to whistle when things heat up, the Teapots are a blend of calm strategy and sudden action, much like the brewing of a perfect cup of tea.
+
 ---
 
 # Aglets
