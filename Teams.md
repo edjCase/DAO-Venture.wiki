@@ -1,10 +1,4 @@
-# DAOball Teams Wiki
-
-Explore the diverse and vibrant teams of DAOball, each with its own unique identity and strategy, competing in the spirit of creativity and community.
-
----
-
-## Paperclips
+# Paperclips
 
 ![Paperclips Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/paperclips.png)
 
@@ -14,7 +8,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 
 ---
 
-## Pancakes
+# Pancakes
 
 ![Pancakes Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/pancakes.png)
 
@@ -24,7 +18,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 
 ---
 
-## Tumbleweeds
+# Tumbleweeds
 
 ![Tumbleweeds Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/tumbleweeds.png)
 
@@ -34,7 +28,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 
 ---
 
-## Corkscrews
+# Corkscrews
 
 ![Corkscrews Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/corkscrews.png)
 
@@ -44,7 +38,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 
 ---
 
-## Teapots
+# Teapots
 
 ![Teapots Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/teapots.png)
 
@@ -53,7 +47,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 **Description:** Steeped in tradition yet always ready to whistle when things heat up, the Teapots are a blend of calm strategy and sudden action, much like the brewing of a perfect cup of tea.
 ---
 
-## Aglets
+# Aglets
 
 ![Aglets Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/aglets.png)
 
@@ -63,7 +57,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 
 ---
 
-## Sock Puppets
+# Sock Puppets
 
 ![Sock Puppets Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/sock-puppets.png)
 
@@ -73,7 +67,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 
 ---
 
-## Bubbles
+# Bubbles
 
 ![Bubbles Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/bubbles.png)
 
@@ -83,7 +77,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 
 ---
 
-## Puddles
+# Puddles
 
 ![Puddles Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/puddles.png)
 
@@ -93,7 +87,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 
 ---
 
-## Doodles
+# Doodles
 
 ![Doodles Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/doodles.png)
 
@@ -103,7 +97,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 
 ---
 
-## Kaleidoscopes
+# Kaleidoscopes
 
 ![Kaleidoscopes Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/kaleidoscopes.png)
 
@@ -113,7 +107,7 @@ Explore the diverse and vibrant teams of DAOball, each with its own unique ident
 
 ---
 
-## Keychains
+# Keychains
 
 ![Keychains Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/keychains.png)
 
