@@ -36,7 +36,7 @@ DAOball is an attempt to explore new ways of online interaction, with a strong e
 
 The Internet Computer introduces a new approach to online development with its blockchain-based foundation, focusing on openness and adaptability. Its decentralized nature allows for a more collaborative and flexible environment, which is particularly beneficial for projects like DAOball.
 
-## Features of ICP:
+## Features
 
 - **Decentralization**: ICP's structure allows DAOball to operate without central control, enabling the community to have a say in the game's development and direction.
   
