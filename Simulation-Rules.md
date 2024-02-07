@@ -1,36 +1,40 @@
-# DAOball Official Rules
+## Gameplay Overview:
 
-Explore the core rules that define DAOball, ensuring a dynamic and engaging experience for all participants.
+1. **Objective**: Teams compete to score more runs by hitting a ball and running around a series of bases to complete a circuit.
+2. **Game Structure**: The game is played over 18 rounds, with each team taking turns at bat in each round.
+3. **Scoring**: Runs are scored when batting players successfully round all bases and return to home plate.
+4. **Outs**: Players can be put 'out' in specific ways, which limits the batting team's opportunity to score.
 
-## Game Structure
+## Detailed Rules:
 
-- DAOball is played over 18 rounds, providing a consistent structure to each match.
+### Strikes and Hits:
 
-## Gameplay Mechanics
+- Every pitch results in either a strike or a hit, simplifying the batting process and accelerating the pace of the game.
 
-- Every pitch results in either a strike or a hit, streamlining the batting process.
-- The batting order is determined randomly at the start of each game, with each position fielding one player. There are no substitutes.
+### Rounds:
 
-## Player Dynamics
+- The game consists of 18 rounds, replacing the traditional inning structure. There are no extensions or early endings to rounds.
 
-- Players must be hit by a thrown ball to be ruled out. This can occur both during base running and in the batting zone.
-- A ball caught in mid-air after being hit also results in the batter being out.
-- In the event of an injury, players continue with reduced capabilities, reflecting their physical condition.
-- Should a player be unable to continue due to incapacitation, they are replaced by an automated device capable of basic catching and movement, albeit with reduced effectiveness.
+### Getting Players Out:
 
-## Additional Rules
+- A player can be put out if the fielding team throws the ball and physically hits the player with it.
+- A batter is also out if a ball they hit is caught before touching the ground.
 
-- Each team consists of nine players, each responsible for one of the defined positions on the field. There are no substitutions, ensuring each player's strategic importance throughout the game.
-- The field is divided into designated zones that dictate play dynamics, including areas for batting, running, and catching.
-- Scoring is achieved by completing a circuit of the bases before being ruled out, with each complete circuit earning one point.
-- Defensive plays focus on strategic positioning and quick reactions to prevent the opposing team from scoring.
-- Equipment standards are set to ensure fair play, with specifications for bats, balls, and protective gear.
-- The spirit of the game emphasizes creativity, strategy, and community engagement. Unsportsmanlike conduct is not tolerated and may result in penalties.
-- Game outcomes and significant decisions can be influenced by community votes, integrating DAO principles into the fabric of the game.
+### Team and Player Structure:
 
-## Governance
+- Each team fields one player per position without substitutions, ensuring consistent team dynamics throughout the game.
+- The batting order is randomized each round, introducing an element of unpredictability and strategy.
 
-- Rule amendments and gameplay adjustments are subject to community proposals and voting, reflecting the decentralized nature of DAOball.
-- Disputes or rule clarifications are resolved by a community-elected governing body, ensuring transparency and fairness.
+### Handling Injuries:
 
-DAOball's rules are designed to foster an inclusive, engaging, and strategic environment, where community and innovation take center stage. Whether participating as a player or a spectator, these rules enhance the DAOball experience, making each match a unique adventure.
+- Injured players continue to participate with reduced stats, reflecting their decreased ability to perform.
+
+### Incapacitated Players:
+
+- If a player is incapacitated, they are replaced by a mechanized "pitching machine" equipped to catch and "run" bases, albeit with lower efficiency than an average player.
+
+### Additional Information:
+
+- **Equipment and Field**: The equipment and field layout are designed to support the unique aspects of DAOball gameplay.
+- **Umpiring and Disputes**: Decisions made by umpires are final, emphasizing fair play and sportsmanship.
+- **Season Structure**: The DAOball season includes regular rounds leading to playoffs, determined by team standings from the regular rounds.
