@@ -1,11 +1,3 @@
-# DAOball Season Structure
-
-Welcome to the DAOball Season wiki page! Here, you'll find all the information you need about the current season's format, schedule, and unique aspects.
-
-## Current Season: Season 1 - The Season of Chaos
-
-Dive into the whirlwind of strategy and community with "The Season of Chaos," where unpredictability reigns supreme, and every match promises new surprises.
-
 ### Regular Season Schedule
 
 - **Duration**: Just over 2 weeks, with matches every day.
