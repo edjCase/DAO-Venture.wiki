@@ -6,8 +6,6 @@
 
 **Description:** Originally a group of office supply enthusiasts, the Paperclips team is known for their ability to hold things together under pressure. Their ingenuity in strategy is as versatile as a paperclip's uses.
 
----
-
 # Pancakes
 
 ![Pancakes Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/pancakes.png)
@@ -16,7 +14,6 @@
 
 **Description:** The Pancakes team, with their layers of talent, emerged from a legendary diner where ideas and syrup flowed freely. They're famous for flipping expectations and serving up surprises.
 
----
 
 # Tumbleweeds
 
@@ -26,7 +23,6 @@
 
 **Description:** Born in the spirit of the wandering tumbleweed, this team is known for their unpredictable movements and rolling past obstacles with ease. They embody the spirit of adventure and adaptability.
 
----
 
 # Corkscrews
 
@@ -36,7 +32,6 @@
 
 **Description:** The Corkscrews, masters of the unexpected twist, are a team that believes in unearthing hidden potential. Their strategies often involve complex turns but always aim for a satisfying finish.
 
----
 
 # Teapots
 
@@ -46,7 +41,6 @@
 
 **Description:** Steeped in tradition yet always ready to whistle when things heat up, the Teapots are a blend of calm strategy and sudden action, much like the brewing of a perfect cup of tea.
 
----
 
 # Aglets
 
@@ -56,7 +50,6 @@
 
 **Description:** This team, named after the small but crucial part of a shoelace, is known for their attention to detail and tying up loose ends in their game plans. The Aglets excel in bringing together small efforts to create a big impact.
 
----
 
 # Sock Puppets
 
@@ -66,8 +59,6 @@
 
 **Description:** With a colorful and imaginative approach, the Sock Puppets team is all about creativity and unexpected maneuvers. They bring joy and surprise to the field, much like a lively puppet show.
 
----
-
 # Bubbles
 
 ![Bubbles Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/bubbles.png)
@@ -76,7 +67,6 @@
 
 **Description:** Light-hearted and whimsical, the Bubbles team is known for their ability to rise above challenges and bring a sense of wonder to the game. Their strategies are often as unpredictable and enchanting as bubbles themselves.
 
----
 
 # Puddles
 
@@ -86,7 +76,6 @@
 
 **Description:** Emerging after a storm, the Puddles team symbolizes resilience and reflection. They adapt to any situation and mirror their opponents' strategies, turning them to their advantage.
 
----
 
 # Doodles
 
@@ -96,7 +85,6 @@
 
 **Description:** Originating from the margins of creativity, the Doodles team is celebrated for their unconventional strategies and free-form approach to the game, much like the whimsical art of doodling.
 
----
 
 # Kaleidoscopes
 
@@ -106,7 +94,6 @@
 
 **Description:** Inspired by the ever-changing and colorful patterns of a kaleidoscope, this team is celebrated for their dynamic and creative strategies. They bring a spectrum of innovative ideas to every game, dazzling their opponents.
 
----
 
 # Keychains
 
