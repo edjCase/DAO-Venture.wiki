@@ -1,4 +1,4 @@
-# Before Times
+# The Before Times
 
 In a world teetering on the edge of its own peculiar demise, humanity's last moments played out not with solemnity but with a whimsical flair characteristic of a civilization too entangled in its own idiosyncrasies to perceive the impending finale. Office skirmishes over trivial matters and towns electing feline mayors underscored the absurd tapestry of human existence that was about to undergo an unimaginable transformation.
 
@@ -6,7 +6,7 @@ With a cosmic wink, humanity took its final, unexpected bow in an event that def
 
 The Earth, now a stage for the silent echoes of yesteryear, witnessed a whimsical resurgence of nature alongside the antics of this enigmatic energy. Baseball gloves and balls stirred to life in deserted fields, statues grinned at private jokes, and empty cars occasionally strolled down lanes echoing with invisible laughter.
 
-# The Stirring at the Stadium
+# The Stirring
 
 In the heart of a world rediscovering its whimsy, a single baseball stadium stood as a beacon of a curious renaissance. This wasn't just any place, but a crucible where the ethereal energy, once scattered and aimless, found a semblance of purpose. Here, amidst the overgrown diamond and faded baselines, the whispers of potential coalesced into a more concerted effort, driven by the collective will to rekindle a fragment of the world's lost joy.
 
