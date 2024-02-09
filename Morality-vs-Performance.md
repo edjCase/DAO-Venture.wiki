@@ -5,11 +5,15 @@
 - **Consequences**: The choices teams make have tangible effects on various aspects of the game:
   - **Team Dynamics**: Ethical choices can strengthen team bonds and trust, while unethical ones may lead to discord and mistrust among team members.
   - **Relationships**: High MP can foster respect and potential alliances with other teams, whereas low MP might result in rivalries and isolation.
-  - **Fan Support**: Fans are more likely to support teams with high MP, boosting morale and possibly providing other benefits, while low MP could lead to fan disillusionment and decreased support.
-
-- **Example Choice**: A team uncovers a secret strategy planned by their next opponents. They must decide whether to:
-  - **Return it**: Earn MP for sportsmanship, potentially gaining an ally but missing a strategic advantage.
-  - **Use it**: Sacrifice MP for a significant edge in the upcoming match, risking relationships and team harmony.
+  - **Chaos**: Low MP can give a higher chance for negative things to happen in a match.
+- **Example Choice**: A team finds that the other's team equipment has been infested by termites
+  - **Don't tell anyone**: Lose MP, other team loses stats
+  - **Buy them new ones**: Gain MP, lose money
+  - **Swap yours**: Gain MP, lose stats
+- **Example 2**: A rare bat appears that can only be used by one team
+  - **No one takes**: Increase MP, no stat bonus
+  - **One team takes**: Taker loses MP, but better stats, other gain MP
+  - **Both try take**: No one better stats, both lose MP
 
 ### End-of-Season: Awards and Morality Impact
 
