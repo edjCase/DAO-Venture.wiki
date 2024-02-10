@@ -7,17 +7,17 @@ Teams face complex decisions between matches, with each choice affecting their p
 
 ### Example Choice 1: Mysterious Artifact Discovery
 - **Donate to the League Museum (Order):** Boosts league-wide respect for your team, slightly increasing fan support but missing out on potential in-match advantages.
-- **Study Secretly (Neutral with a tilt towards Chaos):** Offers a minor stat boost for the next match as your team gains insights, but risks alienating other teams if discovered.
-- **Use in Next Match (Chaos):** Provides a significant stat boost in the next match, with a high risk of negative repercussions from the league for unsportsmanlike conduct.
+- **Study Secretly (Some Chaos):** Offers a minor stat boost for the next match as your team gains insights
+- **Use in Next Match (Large Chaos):** Provides a significant stat boost in the next match, with a high risk of negative repercussions from the league for unsportsmanlike conduct.
 
 ### Example Choice 2: Rival Team in Crisis
-- **Offer Assistance (Order):** Improves team relations and league stability, with a small chance of receiving reciprocal aid in the future. No immediate stat changes but fosters long-term goodwill.
+- **Offer Assistance (Order):** Gain order, but lose some stats due to being tired after crisis
 - **Exploit Situation (Large Chaos):** Gain a significant advantage in your next match against the weakened team, but at the cost of severe damage to your reputation and potential league sanctions.
-- **Stay Neutral (Neutral):** No change to Order/Chaos or stats, maintaining the status quo but possibly missing strategic opportunities.
+- **Stay Neutral (Little Chaos):** Small change to Chaos, but gain nothing
 
 ### Example Choice 3: Experimental Training Technique
 - **Share with All Teams (Large Order):** Significantly boosts league-wide innovation, leading to a small long-term stat increase for all teams, including yours, fostering a spirit of cooperation.
-- **Adopt Cautiously (Neutral with a tilt towards Order):** Provides a moderate stat boost for your team in the next match with minimal risk, reflecting a balanced approach to innovation.
+- **Adopt Cautiously (Little Order):** Provides a moderate stat boost for your team in the next match with minimal risk, reflecting a balanced approach to innovation.
 - **Aggressive Implementation (Chaos):** Offers a large stat boost for the next match but carries the risk of injuries or long-term negative effects, reflecting a high-risk, high-reward strategy.
 
 These nuanced choices ensure that teams must carefully consider the potential benefits and repercussions of their actions, both for their immediate competitive prospects and their standing within the broader DAOball community.
