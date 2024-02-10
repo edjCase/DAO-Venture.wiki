@@ -23,7 +23,7 @@ Teams face complex decisions between matches, with each choice affecting their p
 
 These nuanced choices ensure that teams must carefully consider the potential benefits and repercussions of their actions, both for their immediate competitive prospects and their standing within the broader DAOball community.
 
-## League-Wide Order/Chaos Balance
+# League-Wide Order/Chaos Balance
 The cumulative state of the league's Order/Chaos balance is determined at season's end, affecting end-of-season rewards.
 
 - **Net Order:** If the league achieves a net Order state, teams on the Order side receive bonuses proportional to their Order alignment.
