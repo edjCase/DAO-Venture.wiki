@@ -1,5 +1,3 @@
-# Order vs. Chaos Dynamics
-
 ## Individual Team Order/Chaos Meters
 Each team in DAOball is equipped with an Order/Chaos meter that fluctuates based on decisions made between matches. These decisions can either promote Order, enhancing league stability and cooperation, or Chaos, prioritizing individual team gains at the potential expense of league harmony.
 
