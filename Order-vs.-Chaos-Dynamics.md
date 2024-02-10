@@ -2,7 +2,8 @@
 Each team in DAOball is equipped with an Order/Chaos meter that fluctuates based on decisions made between matches. These decisions can either promote Order, enhancing league stability and cooperation, or Chaos, prioritizing individual team gains at the potential expense of league harmony.
 
 - **Initial Meter Positioning:** Teams start the season at varying points on the Order/Chaos spectrum, influenced by previous seasons' actions or initial team ethos.
-## In-Between Match Choices
+
+# In-Between Match Choices
 Teams face complex decisions between matches, with each choice affecting their position on the Order/Chaos spectrum and potentially impacting their stats for upcoming matches. These choices are not binary but offer a spectrum of outcomes, ranging from large shifts towards Order or Chaos to more neutral stances, each with unique consequences and benefits.
 
 ## Example Choice 1: Mysterious Artifact Discovery
