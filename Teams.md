@@ -59,7 +59,7 @@
 # BACKUP TEAMS
 
 
-# Sock Puppets
+## Sock Puppets
 
 ![Sock Puppets Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/sock-puppets.png)
 
@@ -67,7 +67,7 @@
 
 **Description:** With a colorful and imaginative approach, the Sock Puppets team is all about creativity and unexpected maneuvers. They bring joy and surprise to the field, much like a lively puppet show.
 
-# Bubbles
+## Bubbles
 
 ![Bubbles Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/bubbles.png)
 
@@ -76,7 +76,7 @@
 **Description:** Light-hearted and whimsical, the Bubbles team is known for their ability to rise above challenges and bring a sense of wonder to the game. Their strategies are often as unpredictable and enchanting as bubbles themselves.
 
 
-# Puddles
+## Puddles
 
 ![Puddles Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/puddles.png)
 
@@ -85,7 +85,7 @@
 **Description:** Emerging after a storm, the Puddles team symbolizes resilience and reflection. They adapt to any situation and mirror their opponents' strategies, turning them to their advantage.
 
 
-# Corkscrews
+## Corkscrews
 
 ![Corkscrews Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/corkscrews.png)
 
@@ -94,7 +94,7 @@
 **Description:** The Corkscrews, masters of the unexpected twist, are a team that believes in unearthing hidden potential. Their strategies often involve complex turns but always aim for a satisfying finish.
 
 
-# Paperclips
+## Paperclips
 
 ![Paperclips Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/paperclips.png)
 
@@ -103,7 +103,7 @@
 **Description:** Originally a group of office supply enthusiasts, the Paperclips team is known for their ability to hold things together under pressure. Their ingenuity in strategy is as versatile as a paperclip's uses.
 
 
-# Keychains
+## Keychains
 
 ![Keychains Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/keychains.png)
 
