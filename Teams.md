@@ -1,10 +1,3 @@
-# Paperclips
-
-![Paperclips Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/paperclips.png)
-
-**Motto:** "Binding Challenges, Unfolding Victories"
-
-**Description:** Originally a group of office supply enthusiasts, the Paperclips team is known for their ability to hold things together under pressure. Their ingenuity in strategy is as versatile as a paperclip's uses.
 
 # Pancakes
 
@@ -24,15 +17,6 @@
 **Description:** Born in the spirit of the wandering tumbleweed, this team is known for their unpredictable movements and rolling past obstacles with ease. They embody the spirit of adventure and adaptability.
 
 
-# Corkscrews
-
-![Corkscrews Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/corkscrews.png)
-
-**Motto:** "Twisting Paths to Triumphant Ends"
-
-**Description:** The Corkscrews, masters of the unexpected twist, are a team that believes in unearthing hidden potential. Their strategies often involve complex turns but always aim for a satisfying finish.
-
-
 # Teapots
 
 ![Teapots Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/teapots.png)
@@ -49,6 +33,26 @@
 **Motto:** "Securing Victories, One Step at a Time"
 
 **Description:** This team, named after the small but crucial part of a shoelace, is known for their attention to detail and tying up loose ends in their game plans. The Aglets excel in bringing together small efforts to create a big impact.
+
+
+# Doodles
+
+![Doodles Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/doodles.png)
+
+**Motto:** "Sketching Paths to Victory"
+
+**Description:** Originating from the margins of creativity, the Doodles team is celebrated for their unconventional strategies and free-form approach to the game, much like the whimsical art of doodling.
+
+
+# Kaleidoscopes
+
+![Kaleidoscopes Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/kaleidoscopes.png)
+
+**Motto:** "Shifting Patterns, Shaping Victories"
+
+**Description:** Inspired by the ever-changing and colorful patterns of a kaleidoscope, this team is celebrated for their dynamic and creative strategies. They bring a spectrum of innovative ideas to every game, dazzling their opponents.
+
+# BACKUP TEAMS
 
 
 # Sock Puppets
@@ -77,22 +81,22 @@
 **Description:** Emerging after a storm, the Puddles team symbolizes resilience and reflection. They adapt to any situation and mirror their opponents' strategies, turning them to their advantage.
 
 
-# Doodles
+# Corkscrews
 
-![Doodles Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/doodles.png)
+![Corkscrews Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/corkscrews.png)
 
-**Motto:** "Sketching Paths to Victory"
+**Motto:** "Twisting Paths to Triumphant Ends"
 
-**Description:** Originating from the margins of creativity, the Doodles team is celebrated for their unconventional strategies and free-form approach to the game, much like the whimsical art of doodling.
+**Description:** The Corkscrews, masters of the unexpected twist, are a team that believes in unearthing hidden potential. Their strategies often involve complex turns but always aim for a satisfying finish.
 
 
-# Kaleidoscopes
+# Paperclips
 
-![Kaleidoscopes Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/kaleidoscopes.png)
+![Paperclips Logo](https://raw.githubusercontent.com/edjCase/daoball/main/src/frontend/public/images/team-logos/paperclips.png)
 
-**Motto:** "Shifting Patterns, Shaping Victories"
+**Motto:** "Binding Challenges, Unfolding Victories"
 
-**Description:** Inspired by the ever-changing and colorful patterns of a kaleidoscope, this team is celebrated for their dynamic and creative strategies. They bring a spectrum of innovative ideas to every game, dazzling their opponents.
+**Description:** Originally a group of office supply enthusiasts, the Paperclips team is known for their ability to hold things together under pressure. Their ingenuity in strategy is as versatile as a paperclip's uses.
 
 
 # Keychains
