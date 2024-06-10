@@ -1,3 +1,5 @@
+# PLACEHOLDER, UNKNOWN IF THIS IS TO BE PREGENERATED OR CREATED BY THE COMMUNITY
+
 # The Beginning
 
 Humanity's departure was not marked by silence but by a tempest of chaos, as the fabric of civilization unraveled in an instant. The world, once teeming with life, became the stage for an untamed maelstrom, where the remnants of human creations were tossed and turned in a dance of destruction. Skyscrapers crumbled under their own weight, forests caught in wildfire roars, and dormant weapons of annihilation awoke in a final, tragic flourish. This chaos, born from the sudden absence of humanity, seemed intent on erasing the last traces of its makers.
