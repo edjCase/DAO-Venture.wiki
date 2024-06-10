@@ -17,6 +17,7 @@
 * Way to spend user points from predictions
 * Manual invites to team DAOs
 * Player trading
+* Basic initial set of scenarios for season 0
 
 
 # MVP
@@ -26,6 +27,7 @@
 * Team prizes for winning/entropy levels
 * Predictions affected by win/loss ratio and/or vote ratio
 * More decentralization of core components?
+* Scenarios for season 1
 
 # Post-MVP
 * Fungible token voting/staking
