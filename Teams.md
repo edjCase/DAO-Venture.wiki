@@ -52,6 +52,10 @@
 
 **Description:** Inspired by the ever-changing and colorful patterns of a kaleidoscope, this team is celebrated for their dynamic and creative strategies. They bring a spectrum of innovative ideas to every game, dazzling their opponents.
 
+---
+---
+---
+
 # BACKUP TEAMS
 
 
