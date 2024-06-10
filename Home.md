@@ -1,4 +1,4 @@
-# DAOBall
+# DAOball
 ## Quick Links
 
 - **[How to Play](How-to-Play)**
