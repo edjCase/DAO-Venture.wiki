@@ -18,6 +18,7 @@
 * Manual invites to team DAOs
 * Player trading
 * Basic initial set of scenarios for season 0
+* Entropy balance/max threshold
 
 
 # MVP
